@@ -2,8 +2,8 @@
 
 [![Chat intro](./chat.svg)](mailto:waxm8761@gmail.com)
 
-<h4 align="center">🎓 博士研究生 · PhD Candidate</h4>
-<h4 align="center">🏛️ 北京大学基础医学院 · School of Basic Medical Sciences, Peking University</h4>
+<h4 align="center">🎓 PhD Candidate</h4>
+<h4 align="center">🏛️ School of Basic Medical Sciences, Peking University</h4>
 <h4 align="center">📫 Email: <a href="mailto:waxm8761@gmail.com">waxm8761@gmail.com</a></h4>
 
 <p align="center">
@@ -48,7 +48,7 @@
 
 <br/>
 
-- 🎓 PhD Candidate at School of Basic Medical Sciences, Peking University（北京大学基础医学院博士研究生）
+- 🎓 PhD Candidate at School of Basic Medical Sciences, Peking University
 - 📫 Reach me at [waxm8761@gmail.com](mailto:waxm8761@gmail.com)
 
 <p align="center">
