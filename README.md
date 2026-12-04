@@ -23,31 +23,6 @@
 
 ---
 
-<h1>📊 Github Stats and Activity</h1>
-
-<p align="center">
-  <a href="https://github.com/3-goodStudent">
-    <img height="155px" src="https://github-readme-stats-fast.vercel.app/api?username=3-goodStudent&hide_title=true&show_icons=true&theme=gotham&hide_border=true&include_all_commits=true" alt="3-goodStudent's GitHub stats" />
-  </a>
-  <a href="https://github.com/3-goodStudent">
-    <img height="155px" src="https://streak-stats.demolab.com/?user=3-goodStudent&theme=gotham&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="3-goodStudent's GitHub streak stats" />
-  </a>
-</p>
-
-<br/>
-
-<p align="center">
-  <a href="https://github.com/3-goodStudent">
-    <img height="155px" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=3-goodStudent&hide_title=false&layout=compact&theme=gotham&hide_border=true&count_private=true" alt="Top Languages" />
-  </a>
-</p>
-
-<br/>
-
-[![3-goodStudent's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=3-goodStudent&area=true&hide_border=true)](https://github.com/3-goodStudent)
-
-<br/>
-
 - 🎓 PhD Candidate at School of Basic Medical Sciences, Peking University
 - 📫 Reach me at [waxm8761@gmail.com](mailto:waxm8761@gmail.com)
 
